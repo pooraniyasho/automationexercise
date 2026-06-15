@@ -11,4 +11,9 @@ test('invalid credentials',async({signinapp})=>{
     await signinapp.invalidlogin(data.invalidemail,data.invalidpass);
     await signinapp.login(data.email,data.Pass);
 });
+test('invalid_login',async({signinapp})=>{
+   // await signinapp.logout(data.url);
+    await signinapp.invalidlogin(data.invalidemail,data.invalidpass);
+    await signinapp.login(data.email,data.Pass);
+});
 });
